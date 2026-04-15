@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Resume</title>
+</head>
+<body>
+
+  <h1>Damini Kapse</h1>
+  <h3>Walchand Institute of Technology, Solapur</h3>
+
+  <h2>OST Practical Learning</h2>
+  <p>
+    I learned basic Linux commands, shell scripting, and how to push code to Git using the terminal.
+  </p>
+
+</body>
+</html>
